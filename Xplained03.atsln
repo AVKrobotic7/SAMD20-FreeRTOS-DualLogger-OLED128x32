@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "Xplained03", "Xplained03\Xplained03.cproj", "{1BD9F832-ACA8-4CB2-8AAF-D789E7B92EDA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM = Debug|ARM
+		Release|ARM = Release|ARM
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BD9F832-ACA8-4CB2-8AAF-D789E7B92EDA}.Debug|ARM.ActiveCfg = Debug|ARM
+		{1BD9F832-ACA8-4CB2-8AAF-D789E7B92EDA}.Debug|ARM.Build.0 = Debug|ARM
+		{1BD9F832-ACA8-4CB2-8AAF-D789E7B92EDA}.Release|ARM.ActiveCfg = Release|ARM
+		{1BD9F832-ACA8-4CB2-8AAF-D789E7B92EDA}.Release|ARM.Build.0 = Release|ARM
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
