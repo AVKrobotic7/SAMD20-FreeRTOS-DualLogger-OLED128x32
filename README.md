@@ -6,6 +6,7 @@
 
 ---
 
+
 ## 📸 Hardware Setup & Pinout Overview
 
 | Atmel SAM D20 Xplained Pro + OLED1 (`EXT3`) + IO1 (`EXT1`) | Hardware Bus Pinout & FreeRTOS Memory Map (SVG) |
