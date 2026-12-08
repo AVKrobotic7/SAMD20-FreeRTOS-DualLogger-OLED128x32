@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://w3.org" viewBox="0 0 880 470" width="880" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="880" height="470" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <rect x="0" y="0" width="880" height="52" rx="12" fill="#161b22"/>
+  <rect x="0" y="40" width="880" height="12" fill="#161b22"/>
+  <line x1="0" y1="52" x2="880" y2="52" stroke="#30363d" stroke-width="1.5"/>
+  <text x="24" y="33" fill="#58a6ff" font-size="18" font-weight="bold">ATSAMD20J18 — Hardware Bus Pinout &amp; FreeRTOS Memory Map</text>
+  <text x="856" y="33" fill="#8b949e" font-size="13" text-anchor="end">AVKROBOTICS | SAM D20 Xplained Pro</text>
+
+  <rect x="20" y="68" width="840" height="32" rx="6" fill="#1f6feb"/>
+  <text x="34" y="89" fill="#ffffff" font-size="13" font-weight="bold">Peripheral / Module</text>
+  <text x="255" y="89" fill="#ffffff" font-size="13" font-weight="bold">Bus / Header</text>
+  <text x="415" y="89" fill="#ffffff" font-size="13" font-weight="bold">ATSAMD20J18 Pins</text>
+  <text x="615" y="89" fill="#ffffff" font-size="13" font-weight="bold">Technical Notes</text>
+
+  <rect x="20" y="104" width="840" height="36" rx="4" fill="#161b22"/>
+  <text x="34" y="126" fill="#e6edf3" font-size="12.5" font-weight="600">OLED1 (128x32) + microSD</text>
+  <text x="255" y="126" fill="#79c0ff" font-size="12.5">SERCOM0 (EXT1/3)</text>
+  <text x="415" y="126" fill="#a5d6ff" font-size="12.5">SPI 4 MHz, CS = PA05</text>
+  <text x="615" y="126" fill="#8b949e" font-size="12">Shared SPI0; PA05 forces CD low</text>
+
+  <rect x="20" y="144" width="840" height="36" rx="4" fill="#0d1117" stroke="#21262d"/>
+  <text x="34" y="166" fill="#e6edf3" font-size="12.5" font-weight="600">Winbond W25Q SPI Flash</text>
+  <text x="255" y="166" fill="#79c0ff" font-size="12.5">SERCOM1 (EXT2)</text>
+  <text x="415" y="166" fill="#a5d6ff" font-size="12.5">PA16, PA18, PA19, CS=PA17</text>
+  <text x="615" y="166" fill="#8b949e" font-size="12">32-byte ring logger (xSPIMutex)</text>
+
+  <rect x="20" y="184" width="840" height="36" rx="4" fill="#161b22"/>
+  <text x="34" y="206" fill="#e6edf3" font-size="12.5" font-weight="600">AT30TSE752A Temp Sensor</text>
+  <text x="255" y="206" fill="#79c0ff" font-size="12.5">SERCOM2 I2C (EXT1)</text>
+  <text x="415" y="206" fill="#a5d6ff" font-size="12.5">PA08 (SDA), PA09 (SCL)</text>
+  <text x="615" y="206" fill="#8b949e" font-size="12">Addr 0x4F, Reg 0x00 (0.0625 C)</text>
+
+  <rect x="20" y="224" width="840" height="36" rx="4" fill="#0d1117" stroke="#21262d"/>
+  <text x="34" y="246" fill="#e6edf3" font-size="12.5" font-weight="600">Ambient Light Sensor (IO1)</text>
+  <text x="255" y="246" fill="#79c0ff" font-size="12.5">12-bit ADC (EXT1)</text>
+  <text x="415" y="246" fill="#a5d6ff" font-size="12.5">PA03 (AIN3, INTVCC1)</text>
+  <text x="615" y="246" fill="#8b949e" font-size="12">0..4095 raw to 0..100% scale</text>
+
+  <rect x="20" y="264" width="840" height="36" rx="4" fill="#161b22"/>
+  <text x="34" y="286" fill="#e6edf3" font-size="12.5" font-weight="600">Tactile Buttons 1 / 2 / 3</text>
+  <text x="255" y="286" fill="#79c0ff" font-size="12.5">PORT GPIO (EXT3)</text>
+  <text x="415" y="286" fill="#a5d6ff" font-size="12.5">PA28, PA02, PA03 (Pull-Up)</text>
+  <text x="615" y="286" fill="#8b949e" font-size="12">20 ms scan to xButtonQueue</text>
+
+  <text x="24" y="330" fill="#58a6ff" font-size="15" font-weight="bold">Memory Footprint &amp; FreeRTOS Task Stacks (ATSAMD20J18)</text>
+
+  <text x="24" y="356" fill="#e6edf3" font-size="12.5" font-weight="600">Flash (256 KB): 7.7% Used (~236 KB Free)</text>
+  <rect x="24" y="364" width="400" height="16" rx="4" fill="#21262d"/>
+  <rect x="24" y="364" width="31" height="16" rx="4" fill="#3fb950"/>
+
+  <text x="456" y="356" fill="#e6edf3" font-size="12.5" font-weight="600">SRAM (32 KB): 76.5% Used (~25 KB / 32 KB)</text>
+  <rect x="456" y="364" width="400" height="16" rx="4" fill="#21262d"/>
+  <rect x="456" y="364" width="306" height="16" rx="4" fill="#d29922"/>
+
+  <rect x="24" y="396" width="198" height="54" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="36" y="417" fill="#79c0ff" font-size="12.5" font-weight="bold">vOledTask (Prio 1)</text>
+  <text x="36" y="437" fill="#8b949e" font-size="12">Stack: 512 words (2048 B)</text>
+
+  <rect x="236" y="396" width="198" height="54" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="248" y="417" fill="#79c0ff" font-size="12.5" font-weight="bold">vSdLogTask (Prio 1)</text>
+  <text x="248" y="437" fill="#8b949e" font-size="12">Stack: 512 words (2048 B)</text>
+
+  <rect x="448" y="396" width="198" height="54" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="460" y="417" fill="#79c0ff" font-size="12.5" font-weight="bold">vSensorClockTask (Prio 2)</text>
+  <text x="460" y="437" fill="#8b949e" font-size="12">Stack: 256 words (1024 B)</text>
+
+  <rect x="660" y="396" width="196" height="54" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="672" y="417" fill="#79c0ff" font-size="12.5" font-weight="bold">vButtonScanTask (Prio 3)</text>
+  <text x="672" y="437" fill="#8b949e" font-size="12">Stack: 128 words (512 B)</text>
+</svg>
