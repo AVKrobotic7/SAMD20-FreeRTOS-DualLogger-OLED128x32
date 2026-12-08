@@ -30,6 +30,27 @@ This embedded RTOS project transforms the **Atmel SAM D20 Xplained Pro** evaluat
 
 ---
 
+## 🧩 ASF3 Wizard Modules (Lightweight Repo Setup)
+
+To keep the repository lightweight (~200 KB instead of 5+ MB), the auto-generated `src/ASF/` folder is excluded while all hardware configuration headers remain preserved in `src/config/`.
+
+### Selected ASF3 Modules (`asf.h`)
+* **Generic board support** (`SAM D20 Xplained Pro`) & **SYSTEM** (`Clock`, `GCLK`, `Pinmux`, `Interrupt`, `Power`, `Reset`)
+* **PORT** (`GPIO Pin Control`) & **IOPORT** (`General purpose I/O service`)
+* **SERCOM I2C** (`Master Mode`, Callback APIs) — `AT30TSE752A` temperature sensor (`SERCOM2`)
+* **SERCOM SPI** (`Master Mode`, Callback & Vectored I/O) — OLED1 + microSD (`SERCOM0`) & W25Q Flash (`SERCOM1`)
+* **ADC** (`Analog-to-Digital Converter`, Callback APIs) — Ambient light sensor (`PA03`)
+* **RTC** (`Real Time Counter in Calendar Mode`) & **Delay routines**
+* **SD/MMC stack on SPI interface** & **FatFS file system** + **Memory Control Access Interface**
+* **SSD1306 OLED controller** + **GFX Monochrome** (`Graphic Library`, `Menu System`, `Spin control`, `System Font`)
+* **FreeRTOS** (`Kernel 7.4.2`)
+
+### How to Restore `src/ASF/` in Microchip / Atmel Studio
+1. Open `*.atsln` in **Microchip Studio** (or **Atmel Studio 7**).
+2. Open **Project → ASF Wizard**, verify the modules listed above, and click **Apply** (keeps existing `src/config/` files intact).
+3. Press **`F7`** to build the project.
+
+---
 ## 📊 System Architecture & UI State Machine Diagrams
 
 ### 1. Multi-Bus Hardware & FreeRTOS Architecture
