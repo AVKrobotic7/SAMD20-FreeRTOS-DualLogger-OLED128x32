@@ -11,7 +11,7 @@
 
 | Atmel SAM D20 Xplained Pro + OLED1 (`EXT3`) + IO1 (`EXT1`) | Hardware Bus Pinout & FreeRTOS Memory Map (SVG) |
 | :---: | :---: |
-| ![SAM D20 Xplained Pro Hardware Stack](docs/samd20_xplained_setup.png) | ![ATSAMD20J18 Pinout and Memory SVG](docs/hardware_pinout.svg) |
+| ![SAM D20 Xplained Pro Hardware Stack](docs/samd20_xplained_setup.png) | ![ATSAMD20J18 Pinout and Memory SVG](docs/hardware_pinout.png) |
 
 ---
 
